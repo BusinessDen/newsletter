@@ -1,14 +1,5279 @@
 {
   "metadata": {
-    "generated": "2026-08-26T11:25:34.610012+00:00",
+    "generated": "2026-12-03T12:18:42.482281+00:00",
     "version": 4,
-    "total_sends": 879,
+    "total_sends": 882,
     "date_range": {
       "start": "2023-02-21",
-      "end": "2026-08-25"
+      "end": "2026-12-02"
     }
   },
   "sends": [
+    {
+      "date": "2026-12-02",
+      "email_id": "229154059175",
+      "name": "BD 12.2.26",
+      "recipients": 18983,
+      "sent": 17303,
+      "delivered": 17224,
+      "opens": 3784,
+      "clicks": 2726,
+      "unique_clickers": 1301,
+      "clicks_per_clicker": 2.1,
+      "bounces": 28,
+      "hard_bounces": 0,
+      "soft_bounces": 28,
+      "unsubscribes": 2,
+      "spam_reports": 0,
+      "contacts_lost": 2,
+      "dropped": 1115,
+      "suppressed": 565,
+      "pending": 51,
+      "open_rate": 21.97,
+      "click_rate": 7.49,
+      "click_through_rate": 34.09,
+      "bounce_rate": 0.16,
+      "unsubscribe_rate": 0.01,
+      "device_opens": {
+        "computer": 3212,
+        "mobile": 1341,
+        "unknown": 1475
+      },
+      "device_clicks": {
+        "computer": 1178,
+        "mobile": 979,
+        "unknown": 0
+      },
+      "article_clicks": 1942,
+      "articles": [
+        {
+          "url": "https://businessden.com/thompsons-soccer-first-bar-on-colfax-closes-after-five-months",
+          "title": "Thompsons Soccer First Bar On Colfax Closes After Five Months",
+          "clicks": 786,
+          "unique_clickers": 623,
+          "is_sponsored": false,
+          "click_pct": 20.77
+        },
+        {
+          "url": "https://businessden.com/judge-fines-watson-1m-for-fraud-in-sec-case-stops-short-of-investment-ban",
+          "title": "Judge Fines Watson 1M For Fraud In Sec Case Stops Short Of Investment Ban",
+          "clicks": 396,
+          "unique_clickers": 300,
+          "is_sponsored": false,
+          "click_pct": 10.47
+        },
+        {
+          "url": "https://businessden.com/restaurant-karaoke-spot-backfilling-the-hornet-space-on-broadway",
+          "title": "Restaurant Karaoke Spot Backfilling The Hornet Space On Broadway",
+          "clicks": 248,
+          "unique_clickers": 187,
+          "is_sponsored": false,
+          "click_pct": 6.55
+        },
+        {
+          "url": "https://businessden.com/western-slope-camper-maker-bankrupt",
+          "title": "Western Slope Camper Maker Bankrupt",
+          "clicks": 163,
+          "unique_clickers": 128,
+          "is_sponsored": false,
+          "click_pct": 4.31
+        },
+        {
+          "url": "https://businessden.com/12-months-into-ddda-ownership-pavilions-redevelopment-likely-still-years-away",
+          "title": "12 Months Into Ddda Ownership Pavilions Redevelopment Likely Still Years Away",
+          "clicks": 157,
+          "unique_clickers": 124,
+          "is_sponsored": false,
+          "click_pct": 4.15
+        },
+        {
+          "url": "https://businessden.com/judge-lets-city-fire-top-dia-attorney-after-8-months-on-paid-leave",
+          "title": "Judge Lets City Fire Top Dia Attorney After 8 Months On Paid Leave",
+          "clicks": 100,
+          "unique_clickers": 74,
+          "is_sponsored": false,
+          "click_pct": 2.64
+        },
+        {
+          "url": "https://businessden.com/vegan-staple-watercourse-closes-in-uptown-after-28-years",
+          "title": "Vegan Staple Watercourse Closes In Uptown After 28 Years",
+          "clicks": 92,
+          "unique_clickers": 74,
+          "is_sponsored": false,
+          "click_pct": 2.43
+        }
+      ],
+      "ad_clicks": [
+        {
+          "url": "https://businessden.com",
+          "domain": "businessden.com",
+          "clicks": 39,
+          "unique_clickers": 24
+        },
+        {
+          "url": "https://inbank.com/business-banking-in-denver-co",
+          "domain": "inbank.com",
+          "clicks": 27,
+          "unique_clickers": 27
+        },
+        {
+          "url": "https://share.hsforms.com/1T1oCZk8bTua4brIDi12t3A4x75i",
+          "domain": "share.hsforms.com",
+          "clicks": 27,
+          "unique_clickers": 27
+        },
+        {
+          "url": "https://www.ltgc.com/commercial",
+          "domain": "ltgc.com",
+          "clicks": 19,
+          "unique_clickers": 16
+        },
+        {
+          "url": "https://rovrproducts.com",
+          "domain": "rovrproducts.com",
+          "clicks": 15,
+          "unique_clickers": 14
+        },
+        {
+          "url": "https://irelandstapleton.com",
+          "domain": "irelandstapleton.com",
+          "clicks": 11,
+          "unique_clickers": 11
+        }
+      ],
+      "editorial_clicks": [
+        {
+          "url": "https://www.forbes.com/sites/sofiachierchio/2026/12/01/how-this-27-year-old-founder-turned-his-science-fair-project-into-a-12-million-backed-firefighting-company",
+          "domain": "forbes.com",
+          "clicks": 213,
+          "unique_clickers": 183
+        },
+        {
+          "url": "https://www.littletonindependent.net/centennial_citizen/cooper-s-hawk-winery-opens-flagship-location-in-centennial/article_235dcde5-706f-4f91-8c9f-3417cc39d921.html",
+          "domain": "littletonindependent.net",
+          "clicks": 181,
+          "unique_clickers": 156
+        },
+        {
+          "url": "https://www.denver7.com/news/local-news/csu-plans-to-fire-jim-mora-according-to-cbs-sports#google_vignette",
+          "domain": "denver7.com",
+          "clicks": 153,
+          "unique_clickers": 128
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "domain": "cnbc.com",
+          "clicks": 99,
+          "unique_clickers": 85
+        }
+      ],
+      "geo": [
+        {
+          "city": "denver",
+          "state": "colorado",
+          "lat": 39.7671,
+          "lng": -105.0452,
+          "clicks": 1085,
+          "unique_clickers": 663
+        },
+        {
+          "city": "ashburn",
+          "state": "virginia",
+          "lat": 39.0469,
+          "lng": -77.4903,
+          "clicks": 253,
+          "unique_clickers": 146
+        },
+        {
+          "city": "aurora",
+          "state": "colorado",
+          "lat": 39.7343,
+          "lng": -104.8262,
+          "clicks": 111,
+          "unique_clickers": 67
+        },
+        {
+          "city": "los angeles",
+          "state": "california",
+          "lat": 34.0544,
+          "lng": -118.244,
+          "clicks": 99,
+          "unique_clickers": 13
+        },
+        {
+          "city": "englewood",
+          "state": "colorado",
+          "lat": 39.6124,
+          "lng": -104.8804,
+          "clicks": 91,
+          "unique_clickers": 57
+        },
+        {
+          "city": "parker",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 83,
+          "unique_clickers": 50
+        },
+        {
+          "city": "littleton",
+          "state": "colorado",
+          "lat": 39.6101,
+          "lng": -105.0239,
+          "clicks": 60,
+          "unique_clickers": 48
+        },
+        {
+          "city": "santa clara",
+          "state": "california",
+          "lat": 37.35411,
+          "lng": -121.95549,
+          "clicks": 60,
+          "unique_clickers": 9
+        },
+        {
+          "city": "phoenix",
+          "state": "arizona",
+          "lat": 33.4532,
+          "lng": -112.0748,
+          "clicks": 32,
+          "unique_clickers": 21
+        },
+        {
+          "city": "boston",
+          "state": "massachusetts",
+          "lat": 42.3602,
+          "lng": -71.0594,
+          "clicks": 30,
+          "unique_clickers": 11
+        },
+        {
+          "city": "castle rock",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 27,
+          "unique_clickers": 16
+        },
+        {
+          "city": "golden",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 25,
+          "unique_clickers": 14
+        },
+        {
+          "city": "dallas",
+          "state": "texas",
+          "lat": 32.78306,
+          "lng": -96.8065,
+          "clicks": 25,
+          "unique_clickers": 16
+        },
+        {
+          "city": "boulder",
+          "state": "colorado",
+          "lat": 40.0373,
+          "lng": -105.279,
+          "clicks": 21,
+          "unique_clickers": 11
+        },
+        {
+          "city": "arvada",
+          "state": "colorado",
+          "lat": 39.842,
+          "lng": -105.1101,
+          "clicks": 17,
+          "unique_clickers": 12
+        },
+        {
+          "city": "san francisco",
+          "state": "california",
+          "lat": 37.7794,
+          "lng": -122.4176,
+          "clicks": 15,
+          "unique_clickers": 12
+        },
+        {
+          "city": "new york",
+          "state": "new york",
+          "lat": 40.7126,
+          "lng": -74.0066,
+          "clicks": 14,
+          "unique_clickers": 11
+        },
+        {
+          "city": "columbus",
+          "state": "ohio",
+          "lat": 39.9587,
+          "lng": -82.9987,
+          "clicks": 14,
+          "unique_clickers": 11
+        },
+        {
+          "city": "mountain view",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 12,
+          "unique_clickers": 8
+        },
+        {
+          "city": "thornton",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 10,
+          "unique_clickers": 5
+        },
+        {
+          "city": "steamboat springs",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 10,
+          "unique_clickers": 5
+        },
+        {
+          "city": "broomfield",
+          "state": "colorado",
+          "lat": 39.8831,
+          "lng": -105.1122,
+          "clicks": 9,
+          "unique_clickers": 5
+        },
+        {
+          "city": "scottsdale",
+          "state": "arizona",
+          "lat": 33.4935,
+          "lng": -111.9211,
+          "clicks": 9,
+          "unique_clickers": 5
+        },
+        {
+          "city": "boydton",
+          "state": "virginia",
+          "lat": 36.6694,
+          "lng": -78.3877,
+          "clicks": 9,
+          "unique_clickers": 8
+        },
+        {
+          "city": "glenwood springs",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 8,
+          "unique_clickers": 3
+        },
+        {
+          "city": "nashville",
+          "state": "tennessee",
+          "lat": 36.0964,
+          "lng": -86.8212,
+          "clicks": 8,
+          "unique_clickers": 3
+        },
+        {
+          "city": "houston",
+          "state": "texas",
+          "lat": 29.7646,
+          "lng": -95.3657,
+          "clicks": 7,
+          "unique_clickers": 6
+        },
+        {
+          "city": "morganton",
+          "state": "north carolina",
+          "lat": 35.7464,
+          "lng": -81.6774,
+          "clicks": 6,
+          "unique_clickers": 4
+        },
+        {
+          "city": "salt lake city",
+          "state": "utah",
+          "lat": 40.7592,
+          "lng": -111.8875,
+          "clicks": 6,
+          "unique_clickers": 4
+        },
+        {
+          "city": "louisville",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 6,
+          "unique_clickers": 6
+        },
+        {
+          "city": "charleston",
+          "state": "south carolina",
+          "lat": 32.7771,
+          "lng": -79.9305,
+          "clicks": 6,
+          "unique_clickers": 6
+        },
+        {
+          "city": "oakland",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 6,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lake worth",
+          "state": "florida",
+          "lat": 26.6165,
+          "lng": -80.0444,
+          "clicks": 6,
+          "unique_clickers": 2
+        },
+        {
+          "city": "chicago",
+          "state": "illinois",
+          "lat": 41.87577,
+          "lng": -87.620605,
+          "clicks": 5,
+          "unique_clickers": 5
+        },
+        {
+          "city": "lafayette",
+          "state": "colorado",
+          "lat": 39.997,
+          "lng": -105.0974,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "larkspur",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 5,
+          "unique_clickers": 1
+        },
+        {
+          "city": "des moines",
+          "state": "iowa",
+          "lat": 41.6015,
+          "lng": -93.6127,
+          "clicks": 5,
+          "unique_clickers": 4
+        },
+        {
+          "city": "kansas city",
+          "state": "missouri",
+          "lat": 38.9592,
+          "lng": -94.5961,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "atlanta",
+          "state": "georgia",
+          "lat": 33.7485,
+          "lng": -84.3871,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "sheridan",
+          "state": "wyoming",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "evergreen",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 3
+        },
+        {
+          "city": "irvine",
+          "state": "california",
+          "lat": 33.6914,
+          "lng": -117.7913,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "washington",
+          "state": "district of columbia",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "euless",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "haverhill",
+          "state": "massachusetts",
+          "lat": 42.7853,
+          "lng": -71.0714,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "wheat ridge",
+          "state": "colorado",
+          "lat": 39.7747,
+          "lng": -105.0968,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "cancun",
+          "state": "quintana roo",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "richmond",
+          "state": "virginia",
+          "lat": 37.5538,
+          "lng": -77.4603,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "avon",
+          "state": "colorado",
+          "lat": 39.6308,
+          "lng": -106.52,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "boise",
+          "state": "idaho",
+          "lat": 43.6165,
+          "lng": -116.2001,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "pueblo",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "dulles",
+          "state": "virginia",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "west palm beach",
+          "state": "florida",
+          "lat": 26.7158,
+          "lng": -80.0491,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san diego",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "jacksonville",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "forest park",
+          "state": "illinois",
+          "lat": 41.8734,
+          "lng": -87.8107,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "hickory hills",
+          "state": "illinois",
+          "lat": 41.72559,
+          "lng": -87.82506,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "honolulu",
+          "state": "hawaii",
+          "lat": 21.2891,
+          "lng": -157.8028,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "tulsa",
+          "state": "oklahoma",
+          "lat": 36.1543,
+          "lng": -95.9902,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "marietta",
+          "state": "georgia",
+          "lat": 34.0034,
+          "lng": -84.4605,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "gardena",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "mamaroneck",
+          "state": "new york",
+          "lat": 40.9484,
+          "lng": -73.7324,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sunnyvale",
+          "state": "california",
+          "lat": 37.36883,
+          "lng": -122.03615,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "seattle",
+          "state": "washington",
+          "lat": 47.6109,
+          "lng": -122.3303,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "council bluffs",
+          "state": "iowa",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "diamond bar",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "colorado springs",
+          "state": "colorado",
+          "lat": 38.9301,
+          "lng": -104.8441,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "erie",
+          "state": "colorado",
+          "lat": 40.0537,
+          "lng": -105.043,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "san jose",
+          "state": "san jose",
+          "lat": 9.9346,
+          "lng": -84.0706,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "the valley",
+          "state": "anguilla",
+          "lat": 18.217,
+          "lng": -63.051,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "oklahoma city",
+          "state": "oklahoma",
+          "lat": 35.5144,
+          "lng": -97.5865,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "provo",
+          "state": "utah",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pittsburgh",
+          "state": "pennsylvania",
+          "lat": 40.4858,
+          "lng": -80.017,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "lone tree",
+          "state": "colorado",
+          "lat": 39.5523,
+          "lng": -104.8883,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "warren",
+          "state": "michigan",
+          "lat": 42.5134,
+          "lng": -83.0647,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "morrison",
+          "state": "colorado",
+          "lat": 39.6536,
+          "lng": -105.1911,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "commerce city",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "canoga park",
+          "state": "california",
+          "lat": 34.1994,
+          "lng": -118.5972,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "coconut creek",
+          "state": "florida",
+          "lat": 26.2546,
+          "lng": -80.1762,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cheyenne",
+          "state": "wyoming",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "ponderosa park",
+          "state": "colorado",
+          "lat": 39.4083,
+          "lng": -104.6511,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lakewood",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "sterling",
+          "state": "virginia",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "greenville",
+          "state": "south carolina",
+          "lat": 34.85274,
+          "lng": -82.394135,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fort collins",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "hicksville",
+          "state": "new york",
+          "lat": 40.763332,
+          "lng": -73.52333,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "cabo san lucas",
+          "state": "baja california sur",
+          "lat": 22.8853,
+          "lng": -109.9101,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "eagle butte",
+          "state": "south dakota",
+          "lat": 44.9994,
+          "lng": -101.2415,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "monroe",
+          "state": "north carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "orlando",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "austin",
+          "state": "texas",
+          "lat": 30.2625,
+          "lng": -97.7463,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "raton",
+          "state": "new mexico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "minneapolis",
+          "state": "minnesota",
+          "lat": 45.0435,
+          "lng": -93.4827,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "liberia",
+          "state": "guanacaste",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wentzville",
+          "state": "missouri",
+          "lat": 38.804,
+          "lng": -90.8534,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wellington",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "st louis",
+          "state": "missouri",
+          "lat": 38.7048,
+          "lng": -90.4617,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "o'fallon",
+          "state": "illinois",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "kailua-kona",
+          "state": "hawaii",
+          "lat": 19.6531,
+          "lng": -155.9798,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "rigby",
+          "state": "idaho",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "morgan",
+          "state": "utah",
+          "lat": 41.0361,
+          "lng": -111.6769,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san juan capistrano",
+          "state": "california",
+          "lat": 33.5104,
+          "lng": -117.6591,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "vero beach",
+          "state": "florida",
+          "lat": 27.6327,
+          "lng": -80.4014,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pine",
+          "state": "colorado",
+          "lat": 39.4665,
+          "lng": -105.3732,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "todd creek",
+          "state": "colorado",
+          "lat": 39.978,
+          "lng": -104.8733,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "miami",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "clarksville",
+          "state": "tennessee",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "moreno valley",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san jose",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "brownsburg",
+          "state": "indiana",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "abilene",
+          "state": "texas",
+          "lat": 32.4492,
+          "lng": -99.7337,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sun prairie",
+          "state": "wisconsin",
+          "lat": 43.1899,
+          "lng": -89.2185,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mesa",
+          "state": "arizona",
+          "lat": 33.4393,
+          "lng": -111.7699,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "redmond",
+          "state": "washington",
+          "lat": 47.68222,
+          "lng": -122.12301,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "buffalo",
+          "state": "new york",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "gulf breeze",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "east lansing",
+          "state": "michigan",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "omaha",
+          "state": "nebraska",
+          "lat": 41.2327,
+          "lng": -96.1138,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "louisville",
+          "state": "kentucky",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "ignacio",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bend",
+          "state": "oregon",
+          "lat": 44.0597,
+          "lng": -121.3157,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mexico city",
+          "state": "ciudad de mexico",
+          "lat": 19.4324,
+          "lng": -99.1229,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "montgomery",
+          "state": "alabama",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fontana",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "milwaukee",
+          "state": "wisconsin",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lexington",
+          "state": "kentucky",
+          "lat": 38.0052,
+          "lng": -84.423,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "nehalem",
+          "state": "oregon",
+          "lat": 45.7155,
+          "lng": -123.8921,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "castle pines",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kissimmee",
+          "state": "florida",
+          "lat": 28.3056,
+          "lng": -81.4197,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "billings",
+          "state": "montana",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "greeley",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "carbondale",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "peoria",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "leadville",
+          "state": "colorado",
+          "lat": 39.2458,
+          "lng": -106.3003,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "allen",
+          "state": "texas",
+          "lat": 33.1032,
+          "lng": -96.6706,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "la paz",
+          "state": "baja california sur",
+          "lat": 24.16667,
+          "lng": -110.3,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "aspen",
+          "state": "colorado",
+          "lat": 39.1963,
+          "lng": -106.8226,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mayfield",
+          "state": "kentucky",
+          "lat": 36.74172,
+          "lng": -88.63672,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "palm desert",
+          "state": "california",
+          "lat": 33.7237,
+          "lng": -116.3803,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "queens",
+          "state": "new york",
+          "lat": 40.7465,
+          "lng": -73.909,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cave creek",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cazadero",
+          "state": "california",
+          "lat": 38.5353,
+          "lng": -123.0867,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fort myers",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bangkok",
+          "state": "krung thep maha nakhon bangkok",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "platteville",
+          "state": "colorado",
+          "lat": 40.2102,
+          "lng": -104.8324,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "guymon",
+          "state": "oklahoma",
+          "lat": 36.6828,
+          "lng": -101.48155,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "longmont",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "nampa",
+          "state": "idaho",
+          "lat": 43.5441,
+          "lng": -116.5662,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "raleigh",
+          "state": "north carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "edison",
+          "state": "new jersey",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pearland",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kharkiv",
+          "state": "kharkivs'ka oblast'",
+          "lat": 49.982,
+          "lng": 36.2566,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "berwick",
+          "state": "pennsylvania",
+          "lat": 41.0545,
+          "lng": -76.2333,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "charlotte",
+          "state": "north carolina",
+          "lat": 35.1293,
+          "lng": -80.864,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san clemente",
+          "state": "california",
+          "lat": 33.4601,
+          "lng": -117.6382,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "shawnee",
+          "state": "kansas",
+          "lat": 39.0452,
+          "lng": -94.7189,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "Unknown",
+          "state": "Unknown",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "duchesne",
+          "state": "utah",
+          "lat": 40.1687,
+          "lng": -110.403,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sumter",
+          "state": "south carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "easley",
+          "state": "south carolina",
+          "lat": 34.8295,
+          "lng": -82.5812,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mission",
+          "state": "kansas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "boca raton",
+          "state": "florida",
+          "lat": 26.3594,
+          "lng": -80.0771,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cape town",
+          "state": "western cape",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "montrose",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sacramento",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lincoln",
+          "state": "nebraska",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bergenfield",
+          "state": "new jersey",
+          "lat": 40.9238,
+          "lng": -73.9989,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "chagrin falls",
+          "state": "ohio",
+          "lat": 41.4459,
+          "lng": -81.4212,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "tel aviv",
+          "state": "tel aviv",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "socorro",
+          "state": "new mexico",
+          "lat": 34.0527,
+          "lng": -106.8895,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "west jordan",
+          "state": "utah",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "paris",
+          "state": "arkansas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "irmo",
+          "state": "south carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "roanoke",
+          "state": "alabama",
+          "lat": 33.1493,
+          "lng": -85.3714,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "danielson",
+          "state": "connecticut",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "orland park",
+          "state": "illinois",
+          "lat": 41.6172,
+          "lng": -87.8419,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "navarre",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "brentwood",
+          "state": "tennessee",
+          "lat": 36.0048,
+          "lng": -86.7886,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mundelein",
+          "state": "illinois",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "laguna niguel",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "oak lawn",
+          "state": "illinois",
+          "lat": 41.7124,
+          "lng": -87.7478,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "burlington",
+          "state": "massachusetts",
+          "lat": 42.50482,
+          "lng": -71.19561,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "green bay",
+          "state": "wisconsin",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "anaheim",
+          "state": "california",
+          "lat": 33.8359,
+          "lng": -117.9063,
+          "clicks": 1,
+          "unique_clickers": 1
+        }
+      ],
+      "clicks_by_age": {
+        "0": 2654,
+        "1": 72
+      },
+      "clicks_by_hour": {
+        "0": 1035,
+        "1": 521,
+        "2": 401,
+        "3": 248,
+        "4": 149,
+        "5": 104,
+        "6": 74,
+        "7": 29,
+        "8": 57,
+        "9": 25,
+        "10": 18,
+        "11": 13,
+        "12": 13,
+        "13": 16,
+        "14": 4,
+        "15": 5,
+        "16": 7,
+        "17": 2,
+        "18": 4,
+        "21": 1
+      },
+      "_v": 6
+    },
+    {
+      "date": "2026-12-01",
+      "email_id": "228987189915",
+      "name": "BD 12.1.26",
+      "recipients": 18996,
+      "sent": 17302,
+      "delivered": 17235,
+      "opens": 3767,
+      "clicks": 2921,
+      "unique_clickers": 1336,
+      "clicks_per_clicker": 2.19,
+      "bounces": 67,
+      "hard_bounces": 4,
+      "soft_bounces": 63,
+      "unsubscribes": 9,
+      "spam_reports": 0,
+      "contacts_lost": 13,
+      "dropped": 1129,
+      "suppressed": 565,
+      "pending": 0,
+      "open_rate": 21.86,
+      "click_rate": 7.6,
+      "click_through_rate": 34.78,
+      "bounce_rate": 0.39,
+      "unsubscribe_rate": 0.05,
+      "device_opens": {
+        "computer": 3306,
+        "mobile": 1357,
+        "unknown": 1406
+      },
+      "device_clicks": {
+        "computer": 1239,
+        "mobile": 1074,
+        "unknown": 0
+      },
+      "article_clicks": 2184,
+      "articles": [
+        {
+          "url": "https://businessden.com/vegan-staple-watercourse-closes-in-uptown-after-28-years",
+          "title": "Vegan Staple Watercourse Closes In Uptown After 28 Years",
+          "clicks": 505,
+          "unique_clickers": 413,
+          "is_sponsored": false,
+          "click_pct": 13.41
+        },
+        {
+          "url": "https://businessden.com/denver-department-head-leaves-for-ceo-job",
+          "title": "Denver Department Head Leaves For Ceo Job",
+          "clicks": 483,
+          "unique_clickers": 380,
+          "is_sponsored": false,
+          "click_pct": 12.82
+        },
+        {
+          "url": "https://businessden.com/12-months-into-ddda-ownership-pavilions-redevelopment-likely-still-years-away",
+          "title": "12 Months Into Ddda Ownership Pavilions Redevelopment Likely Still Years Away",
+          "clicks": 480,
+          "unique_clickers": 363,
+          "is_sponsored": false,
+          "click_pct": 12.74
+        },
+        {
+          "url": "https://businessden.com/cherry-creek-jeweler-calls-clients-theft-claims-beyond-outrageous",
+          "title": "Cherry Creek Jeweler Calls Clients Theft Claims Beyond Outrageous",
+          "clicks": 271,
+          "unique_clickers": 222,
+          "is_sponsored": false,
+          "click_pct": 7.19
+        },
+        {
+          "url": "https://businessden.com/judge-lets-city-fire-top-dia-attorney-after-8-months-on-paid-leave",
+          "title": "Judge Lets City Fire Top Dia Attorney After 8 Months On Paid Leave",
+          "clicks": 260,
+          "unique_clickers": 202,
+          "is_sponsored": false,
+          "click_pct": 6.9
+        },
+        {
+          "url": "https://businessden.com/urban-villages-ceo-steps-down-to-launch-airbnb-related-startup",
+          "title": "Urban Villages Ceo Steps Down To Launch Airbnb Related Startup",
+          "clicks": 185,
+          "unique_clickers": 154,
+          "is_sponsored": false,
+          "click_pct": 4.91
+        }
+      ],
+      "ad_clicks": [
+        {
+          "url": "https://businessden.com",
+          "domain": "businessden.com",
+          "clicks": 39,
+          "unique_clickers": 24
+        },
+        {
+          "url": "https://secure.webrez.com/hotel/3324?_gl=1%2Al63akn%2A_gcl_au%2AMTMxMjAyNjE4Ni4xNzkwMjYwMTQ0Li0uLS4xNzkwMjYwMzcxLjk3ODc1ODg5OC4xNzkyNDI3NjQzLjE3OTI0Mjc2NDI.%2A_ga%2AMjAyMjc3NjU3MC4xNzgwOTU4MzM2%2A_ga_Y5VMM12X7J%2AczE3OTU2MTg3MjgkbzI3JGcwJHQxNzk1NjE4NzI5JGo1OSRsMCRoMA..",
+          "domain": "secure.webrez.com",
+          "clicks": 38,
+          "unique_clickers": 36
+        },
+        {
+          "url": "https://share.hsforms.com/1T1oCZk8bTua4brIDi12t3A4x75i",
+          "domain": "share.hsforms.com",
+          "clicks": 28,
+          "unique_clickers": 27
+        },
+        {
+          "url": "https://www.alpinebank.com/commercial",
+          "domain": "alpinebank.com",
+          "clicks": 17,
+          "unique_clickers": 16
+        },
+        {
+          "url": "https://richardscarrington.com",
+          "domain": "richardscarrington.com",
+          "clicks": 13,
+          "unique_clickers": 12
+        },
+        {
+          "url": "https://ncscolorado.fntg.com",
+          "domain": "ncscolorado.fntg.com",
+          "clicks": 13,
+          "unique_clickers": 12
+        },
+        {
+          "url": "https://anchoreng.com",
+          "domain": "anchoreng.com",
+          "clicks": 12,
+          "unique_clickers": 12
+        }
+      ],
+      "editorial_clicks": [
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/11/30/deion-sanders-to-return-as-colorado-football-coach-in-2027/92997195007",
+          "domain": "usatoday.com",
+          "clicks": 169,
+          "unique_clickers": 140
+        },
+        {
+          "url": "https://www.santafenewmexican.com/news/local_news/super-el-ni-o-drives-enthusiasm-draws-crowds-to-new-mexico-ski-slopes/article_76b6395c-0158-469b-93e8-26d66f0ae55f.html",
+          "domain": "santafenewmexican.com",
+          "clicks": 155,
+          "unique_clickers": 124
+        },
+        {
+          "url": "https://www.9news.com/article/sports/nfl/denver-broncos/denver-broncos-seek-burnham-yard-rezoning-still-call-it-preferred-site-for-new-stadium/73-fbdd5cc7-e55d-4885-98b4-93b4f08c7211",
+          "domain": "9news.com",
+          "clicks": 146,
+          "unique_clickers": 120
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/26/business/spacex-satellites-space-data-centers-intl",
+          "domain": "cnn.com",
+          "clicks": 107,
+          "unique_clickers": 92
+        }
+      ],
+      "geo": [
+        {
+          "city": "denver",
+          "state": "colorado",
+          "lat": 39.7321,
+          "lng": -104.9555,
+          "clicks": 1223,
+          "unique_clickers": 714
+        },
+        {
+          "city": "ashburn",
+          "state": "virginia",
+          "lat": 39.0469,
+          "lng": -77.4903,
+          "clicks": 252,
+          "unique_clickers": 130
+        },
+        {
+          "city": "los angeles",
+          "state": "california",
+          "lat": 34.0515,
+          "lng": -118.2707,
+          "clicks": 99,
+          "unique_clickers": 14
+        },
+        {
+          "city": "aurora",
+          "state": "colorado",
+          "lat": 39.6562,
+          "lng": -104.7866,
+          "clicks": 87,
+          "unique_clickers": 64
+        },
+        {
+          "city": "englewood",
+          "state": "colorado",
+          "lat": 39.6124,
+          "lng": -104.8804,
+          "clicks": 77,
+          "unique_clickers": 49
+        },
+        {
+          "city": "santa clara",
+          "state": "california",
+          "lat": 37.35411,
+          "lng": -121.95549,
+          "clicks": 61,
+          "unique_clickers": 10
+        },
+        {
+          "city": "parker",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 60,
+          "unique_clickers": 37
+        },
+        {
+          "city": "littleton",
+          "state": "colorado",
+          "lat": 39.4845,
+          "lng": -105.0561,
+          "clicks": 53,
+          "unique_clickers": 42
+        },
+        {
+          "city": "phoenix",
+          "state": "arizona",
+          "lat": 33.4532,
+          "lng": -112.0748,
+          "clicks": 49,
+          "unique_clickers": 32
+        },
+        {
+          "city": "boydton",
+          "state": "virginia",
+          "lat": 36.6694,
+          "lng": -78.3877,
+          "clicks": 33,
+          "unique_clickers": 7
+        },
+        {
+          "city": "castle rock",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 33,
+          "unique_clickers": 17
+        },
+        {
+          "city": "golden",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 27,
+          "unique_clickers": 13
+        },
+        {
+          "city": "boulder",
+          "state": "colorado",
+          "lat": 40.05,
+          "lng": -105.217,
+          "clicks": 24,
+          "unique_clickers": 12
+        },
+        {
+          "city": "boston",
+          "state": "massachusetts",
+          "lat": 42.3576,
+          "lng": -71.0514,
+          "clicks": 20,
+          "unique_clickers": 9
+        },
+        {
+          "city": "san francisco",
+          "state": "california",
+          "lat": 37.7794,
+          "lng": -122.4176,
+          "clicks": 18,
+          "unique_clickers": 14
+        },
+        {
+          "city": "arvada",
+          "state": "colorado",
+          "lat": 39.7945,
+          "lng": -105.0953,
+          "clicks": 17,
+          "unique_clickers": 10
+        },
+        {
+          "city": "new york",
+          "state": "new york",
+          "lat": 40.7126,
+          "lng": -74.0066,
+          "clicks": 17,
+          "unique_clickers": 11
+        },
+        {
+          "city": "dallas",
+          "state": "texas",
+          "lat": 32.7797,
+          "lng": -96.8022,
+          "clicks": 17,
+          "unique_clickers": 12
+        },
+        {
+          "city": "thornton",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 16,
+          "unique_clickers": 12
+        },
+        {
+          "city": "chicago",
+          "state": "illinois",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 15,
+          "unique_clickers": 7
+        },
+        {
+          "city": "mountain view",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 14,
+          "unique_clickers": 11
+        },
+        {
+          "city": "scottsdale",
+          "state": "arizona",
+          "lat": 33.4935,
+          "lng": -111.9211,
+          "clicks": 13,
+          "unique_clickers": 6
+        },
+        {
+          "city": "sunnyvale",
+          "state": "california",
+          "lat": 37.36883,
+          "lng": -122.03615,
+          "clicks": 12,
+          "unique_clickers": 7
+        },
+        {
+          "city": "larkspur",
+          "state": "colorado",
+          "lat": 39.2296,
+          "lng": -104.8825,
+          "clicks": 12,
+          "unique_clickers": 3
+        },
+        {
+          "city": "columbus",
+          "state": "ohio",
+          "lat": 39.9587,
+          "lng": -82.9987,
+          "clicks": 12,
+          "unique_clickers": 4
+        },
+        {
+          "city": "the valley",
+          "state": "anguilla",
+          "lat": 18.217,
+          "lng": -63.051,
+          "clicks": 11,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wheat ridge",
+          "state": "colorado",
+          "lat": 39.7747,
+          "lng": -105.0968,
+          "clicks": 11,
+          "unique_clickers": 6
+        },
+        {
+          "city": "houston",
+          "state": "texas",
+          "lat": 29.7646,
+          "lng": -95.3657,
+          "clicks": 9,
+          "unique_clickers": 5
+        },
+        {
+          "city": "steamboat springs",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 9,
+          "unique_clickers": 4
+        },
+        {
+          "city": "richmond",
+          "state": "virginia",
+          "lat": 37.5538,
+          "lng": -77.4603,
+          "clicks": 9,
+          "unique_clickers": 4
+        },
+        {
+          "city": "louisville",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 9,
+          "unique_clickers": 5
+        },
+        {
+          "city": "des moines",
+          "state": "iowa",
+          "lat": 41.6015,
+          "lng": -93.6127,
+          "clicks": 8,
+          "unique_clickers": 7
+        },
+        {
+          "city": "colorado springs",
+          "state": "colorado",
+          "lat": 38.7463,
+          "lng": -104.7179,
+          "clicks": 8,
+          "unique_clickers": 4
+        },
+        {
+          "city": "omaha",
+          "state": "nebraska",
+          "lat": 41.2612,
+          "lng": -95.9354,
+          "clicks": 8,
+          "unique_clickers": 2
+        },
+        {
+          "city": "broomfield",
+          "state": "colorado",
+          "lat": 39.8831,
+          "lng": -105.1122,
+          "clicks": 7,
+          "unique_clickers": 5
+        },
+        {
+          "city": "glenwood springs",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 7,
+          "unique_clickers": 5
+        },
+        {
+          "city": "miami",
+          "state": "florida",
+          "lat": 25.9585,
+          "lng": -80.1381,
+          "clicks": 6,
+          "unique_clickers": 6
+        },
+        {
+          "city": "la paz",
+          "state": "baja california sur",
+          "lat": 24.16667,
+          "lng": -110.3,
+          "clicks": 6,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kailua-kona",
+          "state": "hawaii",
+          "lat": 19.6531,
+          "lng": -155.9798,
+          "clicks": 5,
+          "unique_clickers": 1
+        },
+        {
+          "city": "guadalajara",
+          "state": "jalisco",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 5,
+          "unique_clickers": 2
+        },
+        {
+          "city": "lone tree",
+          "state": "colorado",
+          "lat": 39.5523,
+          "lng": -104.8883,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "orlando",
+          "state": "florida",
+          "lat": 28.5436,
+          "lng": -81.3738,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "kansas city",
+          "state": "missouri",
+          "lat": 38.9592,
+          "lng": -94.5961,
+          "clicks": 5,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pleasanton",
+          "state": "california",
+          "lat": 37.6652,
+          "lng": -121.8734,
+          "clicks": 5,
+          "unique_clickers": 4
+        },
+        {
+          "city": "sherwood",
+          "state": "oregon",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "westminster",
+          "state": "colorado",
+          "lat": 39.9073,
+          "lng": -105.0156,
+          "clicks": 4,
+          "unique_clickers": 4
+        },
+        {
+          "city": "hickory hills",
+          "state": "illinois",
+          "lat": 41.72559,
+          "lng": -87.82506,
+          "clicks": 4,
+          "unique_clickers": 3
+        },
+        {
+          "city": "charleston",
+          "state": "south carolina",
+          "lat": 32.7771,
+          "lng": -79.9305,
+          "clicks": 4,
+          "unique_clickers": 4
+        },
+        {
+          "city": "council bluffs",
+          "state": "iowa",
+          "lat": 41.2591,
+          "lng": -95.8517,
+          "clicks": 4,
+          "unique_clickers": 4
+        },
+        {
+          "city": "washington",
+          "state": "district of columbia",
+          "lat": 38.89539,
+          "lng": -77.039474,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "detroit",
+          "state": "michigan",
+          "lat": 42.3318,
+          "lng": -83.0465,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san clemente",
+          "state": "california",
+          "lat": 33.4601,
+          "lng": -117.6382,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "west jordan",
+          "state": "utah",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "boca raton",
+          "state": "florida",
+          "lat": 26.3594,
+          "lng": -80.0771,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "atlanta",
+          "state": "georgia",
+          "lat": 33.7485,
+          "lng": -84.3871,
+          "clicks": 4,
+          "unique_clickers": 4
+        },
+        {
+          "city": "montrose",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "monroe",
+          "state": "north carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pueblo",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "silver city",
+          "state": "new mexico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "irvine",
+          "state": "california",
+          "lat": 33.6914,
+          "lng": -117.7913,
+          "clicks": 4,
+          "unique_clickers": 4
+        },
+        {
+          "city": "navarre",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "greeley",
+          "state": "colorado",
+          "lat": 40.4102,
+          "lng": -104.7584,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "raleigh",
+          "state": "north carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "avon",
+          "state": "colorado",
+          "lat": 39.6308,
+          "lng": -106.52,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "nashville",
+          "state": "tennessee",
+          "lat": 36.1406,
+          "lng": -86.7508,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "atwood",
+          "state": "kansas",
+          "lat": 39.816,
+          "lng": -101.0414,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "brooklyn",
+          "state": "new york",
+          "lat": 40.6469,
+          "lng": -73.9344,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "cancun",
+          "state": "quintana roo",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lakewood",
+          "state": "colorado",
+          "lat": 39.7425,
+          "lng": -105.098,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "peoria",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pembroke pines",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "paris",
+          "state": "arkansas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "santa clarita",
+          "state": "california",
+          "lat": 34.3802,
+          "lng": -118.5219,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "greenville",
+          "state": "south carolina",
+          "lat": 34.85274,
+          "lng": -82.394135,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cabo san lucas",
+          "state": "baja california sur",
+          "lat": 22.8853,
+          "lng": -109.9101,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san juan",
+          "state": "puerto rico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "mamaroneck",
+          "state": "new york",
+          "lat": 40.9484,
+          "lng": -73.7324,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "tel aviv",
+          "state": "tel aviv",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "tulsa",
+          "state": "oklahoma",
+          "lat": 36.1543,
+          "lng": -95.9902,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "mililani",
+          "state": "hawaii",
+          "lat": 21.447618,
+          "lng": -158.02216,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "salt lake city",
+          "state": "utah",
+          "lat": 40.7592,
+          "lng": -111.8875,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "albuquerque",
+          "state": "new mexico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "montreal",
+          "state": "quebec",
+          "lat": 45.5075,
+          "lng": -73.5887,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "longmont",
+          "state": "colorado",
+          "lat": 40.1559,
+          "lng": -105.1624,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "lovington",
+          "state": "new mexico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kapaa",
+          "state": "hawaii",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sofia",
+          "state": "sofia-grad",
+          "lat": 42.6951,
+          "lng": 23.325,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "milwaukee",
+          "state": "wisconsin",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "hicksville",
+          "state": "new york",
+          "lat": 40.763332,
+          "lng": -73.52333,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "san jose",
+          "state": "san jose",
+          "lat": 9.9346,
+          "lng": -84.0706,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fort collins",
+          "state": "colorado",
+          "lat": 40.5447,
+          "lng": -105.1069,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "silverthorne",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "edwards",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "sioux falls",
+          "state": "south dakota",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "traverse city",
+          "state": "michigan",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san diego",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "stamford",
+          "state": "connecticut",
+          "lat": 41.053455,
+          "lng": -73.53935,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "peterborough",
+          "state": "peterborough",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fort myers",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cave creek",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "forest park",
+          "state": "illinois",
+          "lat": 41.8734,
+          "lng": -87.8107,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "burley",
+          "state": "idaho",
+          "lat": 42.5244,
+          "lng": -113.7931,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "frankfurt am main",
+          "state": "hessen",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "estes park",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san juan capistrano",
+          "state": "california",
+          "lat": 33.5104,
+          "lng": -117.6591,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "santiago",
+          "state": "region metro de santiago",
+          "lat": -33.4521,
+          "lng": -70.6536,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "whitefish",
+          "state": "montana",
+          "lat": 48.4072,
+          "lng": -114.3415,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "gilbert",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "warrenton",
+          "state": "oregon",
+          "lat": 46.1677,
+          "lng": -123.9171,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "commerce city",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "santa maria",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "morganton",
+          "state": "north carolina",
+          "lat": 35.7464,
+          "lng": -81.6774,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "edison",
+          "state": "new jersey",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san jose",
+          "state": "california",
+          "lat": 37.3388,
+          "lng": -121.8916,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "provo",
+          "state": "utah",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "rockwall",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "chesaning",
+          "state": "michigan",
+          "lat": 43.1837,
+          "lng": -84.1151,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "alexandria",
+          "state": "virginia",
+          "lat": 38.8155,
+          "lng": -77.1205,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "ignacio",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fontana",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "canoga park",
+          "state": "california",
+          "lat": 34.1994,
+          "lng": -118.5972,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "miami beach",
+          "state": "florida",
+          "lat": 25.7916,
+          "lng": -80.1327,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "castle pines",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "platteville",
+          "state": "colorado",
+          "lat": 40.2102,
+          "lng": -104.8324,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "snowflake",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "granby",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "hopkinsville",
+          "state": "kentucky",
+          "lat": 36.8633,
+          "lng": -87.4848,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "avondale",
+          "state": "arizona",
+          "lat": 33.4312,
+          "lng": -112.3466,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pine",
+          "state": "colorado",
+          "lat": 39.4665,
+          "lng": -105.3732,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sun prairie",
+          "state": "wisconsin",
+          "lat": 43.1899,
+          "lng": -89.2185,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "chadron",
+          "state": "nebraska",
+          "lat": 42.8214,
+          "lng": -102.9969,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "apopka",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "ocala",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "manassas",
+          "state": "virginia",
+          "lat": 38.7493,
+          "lng": -77.4719,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kissimmee",
+          "state": "florida",
+          "lat": 28.3056,
+          "lng": -81.4197,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "minneapolis",
+          "state": "minnesota",
+          "lat": 44.9834,
+          "lng": -93.2622,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "morrison",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "warsaw",
+          "state": "indiana",
+          "lat": 41.2437,
+          "lng": -85.8528,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "calhoun",
+          "state": "georgia",
+          "lat": 34.4993,
+          "lng": -84.9373,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fort lauderdale",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lincoln",
+          "state": "nebraska",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bakersfield",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bemidji",
+          "state": "minnesota",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "riverside",
+          "state": "california",
+          "lat": 33.9258,
+          "lng": -117.4899,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "duchesne",
+          "state": "utah",
+          "lat": 40.1687,
+          "lng": -110.403,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "queens",
+          "state": "new york",
+          "lat": 40.7465,
+          "lng": -73.909,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wentzville",
+          "state": "missouri",
+          "lat": 38.804,
+          "lng": -90.8534,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bethpage",
+          "state": "new york",
+          "lat": 40.744286,
+          "lng": -73.48193,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "frederick",
+          "state": "colorado",
+          "lat": 40.095,
+          "lng": -104.9378,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "montevideo",
+          "state": "montevideo",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "irmo",
+          "state": "south carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "anchorage",
+          "state": "alaska",
+          "lat": 61.2199,
+          "lng": -149.9077,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wenatchee",
+          "state": "washington",
+          "lat": 47.4221,
+          "lng": -120.3266,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "shelby",
+          "state": "montana",
+          "lat": 48.5065,
+          "lng": -111.841,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "birmingham",
+          "state": "alabama",
+          "lat": 33.5226,
+          "lng": -86.8033,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pittsburgh",
+          "state": "pennsylvania",
+          "lat": 40.4858,
+          "lng": -80.017,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "baton rouge",
+          "state": "louisiana",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "vail",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "el paso",
+          "state": "texas",
+          "lat": 31.758694,
+          "lng": -106.487045,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "erie",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "tucumcari",
+          "state": "new mexico",
+          "lat": 35.1658,
+          "lng": -103.7173,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "vientiane",
+          "state": "vientiane prefecture",
+          "lat": 17.9641,
+          "lng": 102.5987,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "windsor",
+          "state": "connecticut",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "highland park",
+          "state": "illinois",
+          "lat": 42.176,
+          "lng": -87.809,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "guymon",
+          "state": "oklahoma",
+          "lat": 36.6828,
+          "lng": -101.48155,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "basalt",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san antonio",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "socorro",
+          "state": "new mexico",
+          "lat": 34.0527,
+          "lng": -106.8895,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "riverton",
+          "state": "wyoming",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "aspen",
+          "state": "colorado",
+          "lat": 39.1963,
+          "lng": -106.8226,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san ysidro",
+          "state": "new mexico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mexico city",
+          "state": "ciudad de mexico",
+          "lat": 19.4324,
+          "lng": -99.1229,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "salida",
+          "state": "colorado",
+          "lat": 38.5265,
+          "lng": -105.9954,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "tyler",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "buena vista",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "spring hill",
+          "state": "tennessee",
+          "lat": 35.7512,
+          "lng": -86.93,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "st louis",
+          "state": "missouri",
+          "lat": 38.6587,
+          "lng": -90.461,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lake worth",
+          "state": "florida",
+          "lat": 26.6165,
+          "lng": -80.0444,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pensacola",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "brentwood",
+          "state": "tennessee",
+          "lat": 36.0048,
+          "lng": -86.7886,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "port saint lucie",
+          "state": "florida",
+          "lat": 27.2621,
+          "lng": -80.3835,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "goodlettsville",
+          "state": "tennessee",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "springfield",
+          "state": "illinois",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wellington",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        }
+      ],
+      "clicks_by_age": {
+        "0": 2789,
+        "1": 121,
+        "2": 11
+      },
+      "clicks_by_hour": {
+        "0": 1077,
+        "1": 576,
+        "2": 447,
+        "3": 283,
+        "4": 111,
+        "5": 94,
+        "6": 54,
+        "7": 40,
+        "8": 54,
+        "9": 32,
+        "10": 27,
+        "11": 9,
+        "12": 5,
+        "13": 11,
+        "14": 22,
+        "15": 3,
+        "16": 4,
+        "20": 1,
+        "23": 1
+      },
+      "_v": 6
+    },
+    {
+      "date": "2026-11-30",
+      "email_id": "228671278451",
+      "name": "BD 11.30.26",
+      "recipients": 19010,
+      "sent": 17311,
+      "delivered": 17242,
+      "opens": 4475,
+      "clicks": 3688,
+      "unique_clickers": 1620,
+      "clicks_per_clicker": 2.28,
+      "bounces": 69,
+      "hard_bounces": 6,
+      "soft_bounces": 63,
+      "unsubscribes": 12,
+      "spam_reports": 1,
+      "contacts_lost": 19,
+      "dropped": 1134,
+      "suppressed": 565,
+      "pending": 0,
+      "open_rate": 25.95,
+      "click_rate": 9.27,
+      "click_through_rate": 35.71,
+      "bounce_rate": 0.4,
+      "unsubscribe_rate": 0.07,
+      "device_opens": {
+        "computer": 3667,
+        "mobile": 1320,
+        "unknown": 2462
+      },
+      "device_clicks": {
+        "computer": 1752,
+        "mobile": 1232,
+        "unknown": 0
+      },
+      "article_clicks": 2565,
+      "articles": [
+        {
+          "url": "https://businessden.com/urban-villages-ceo-steps-down-to-launch-airbnb-related-startup",
+          "title": "Urban Villages Ceo Steps Down To Launch Airbnb Related Startup",
+          "clicks": 751,
+          "unique_clickers": 614,
+          "is_sponsored": false,
+          "click_pct": 16.78
+        },
+        {
+          "url": "https://businessden.com/cherry-creek-jeweler-calls-clients-theft-claims-beyond-outrageous",
+          "title": "Cherry Creek Jeweler Calls Clients Theft Claims Beyond Outrageous",
+          "clicks": 639,
+          "unique_clickers": 517,
+          "is_sponsored": false,
+          "click_pct": 14.28
+        },
+        {
+          "url": "https://businessden.com/downtown-denvers-business-improvement-district-could-get-a-45-year-overhaul",
+          "title": "Downtown Denvers Business Improvement District Could Get A 45 Year Overhaul",
+          "clicks": 438,
+          "unique_clickers": 334,
+          "is_sponsored": false,
+          "click_pct": 9.79
+        },
+        {
+          "url": "https://businessden.com/tavern-on-blake-owner-leases-former-riot-house",
+          "title": "Tavern On Blake Owner Leases Former Riot House",
+          "clicks": 375,
+          "unique_clickers": 305,
+          "is_sponsored": false,
+          "click_pct": 8.38
+        },
+        {
+          "url": "https://businessden.com/lender-forecloses-on-rino-industrial-property",
+          "title": "Lender Forecloses On Rino Industrial Property",
+          "clicks": 362,
+          "unique_clickers": 284,
+          "is_sponsored": false,
+          "click_pct": 8.09
+        }
+      ],
+      "ad_clicks": [
+        {
+          "url": "https://businessden.com",
+          "domain": "businessden.com",
+          "clicks": 50,
+          "unique_clickers": 31
+        },
+        {
+          "url": "http://www.southstatebank.com",
+          "domain": "southstatebank.com",
+          "clicks": 38,
+          "unique_clickers": 32
+        },
+        {
+          "url": "https://inbank.com/business-banking-in-denver-co",
+          "domain": "inbank.com",
+          "clicks": 28,
+          "unique_clickers": 28
+        },
+        {
+          "url": "https://share.hsforms.com/1T1oCZk8bTua4brIDi12t3A4x75i",
+          "domain": "share.hsforms.com",
+          "clicks": 26,
+          "unique_clickers": 26
+        },
+        {
+          "url": "https://rovrproducts.com",
+          "domain": "rovrproducts.com",
+          "clicks": 17,
+          "unique_clickers": 16
+        },
+        {
+          "url": "https://www.ltgc.com/commercial",
+          "domain": "ltgc.com",
+          "clicks": 16,
+          "unique_clickers": 16
+        },
+        {
+          "url": "https://irelandstapleton.com",
+          "domain": "irelandstapleton.com",
+          "clicks": 15,
+          "unique_clickers": 14
+        }
+      ],
+      "editorial_clicks": [
+        {
+          "url": "https://nypost.com/2026/11/29/us-news/shockingly-few-americans-have-claimed-250-in-trump-accounts-for-their-kids-michael-dell-says",
+          "domain": "nypost.com",
+          "clicks": 389,
+          "unique_clickers": 333
+        },
+        {
+          "url": "https://www.9news.com/article/money/business/small-business/wax-trax-car-smashes-record-store/73-6f835970-6a7a-4483-bbb2-1acb8da9500c",
+          "domain": "9news.com",
+          "clicks": 275,
+          "unique_clickers": 227
+        },
+        {
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+          "domain": "npr.org",
+          "clicks": 176,
+          "unique_clickers": 149
+        },
+        {
+          "url": "https://www.summitdaily.com/news/breckenridge-considers-leasing-16-million-gallons-more-water-to-vail-resorts-for-snowmaking-amid-dry-conditions",
+          "domain": "summitdaily.com",
+          "clicks": 76,
+          "unique_clickers": 63
+        }
+      ],
+      "geo": [
+        {
+          "city": "denver",
+          "state": "colorado",
+          "lat": 39.7321,
+          "lng": -104.9555,
+          "clicks": 1544,
+          "unique_clickers": 826
+        },
+        {
+          "city": "ashburn",
+          "state": "virginia",
+          "lat": 39.0469,
+          "lng": -77.4903,
+          "clicks": 334,
+          "unique_clickers": 165
+        },
+        {
+          "city": "englewood",
+          "state": "colorado",
+          "lat": 39.6124,
+          "lng": -104.8804,
+          "clicks": 112,
+          "unique_clickers": 61
+        },
+        {
+          "city": "aurora",
+          "state": "colorado",
+          "lat": 39.6562,
+          "lng": -104.7866,
+          "clicks": 106,
+          "unique_clickers": 68
+        },
+        {
+          "city": "los angeles",
+          "state": "california",
+          "lat": 34.0544,
+          "lng": -118.244,
+          "clicks": 93,
+          "unique_clickers": 14
+        },
+        {
+          "city": "parker",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 91,
+          "unique_clickers": 45
+        },
+        {
+          "city": "littleton",
+          "state": "colorado",
+          "lat": 39.5404,
+          "lng": -104.9183,
+          "clicks": 72,
+          "unique_clickers": 44
+        },
+        {
+          "city": "santa clara",
+          "state": "california",
+          "lat": 37.35411,
+          "lng": -121.95549,
+          "clicks": 47,
+          "unique_clickers": 9
+        },
+        {
+          "city": "castle rock",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 40,
+          "unique_clickers": 22
+        },
+        {
+          "city": "phoenix",
+          "state": "arizona",
+          "lat": 33.5093,
+          "lng": -112.0563,
+          "clicks": 40,
+          "unique_clickers": 27
+        },
+        {
+          "city": "golden",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 38,
+          "unique_clickers": 21
+        },
+        {
+          "city": "arvada",
+          "state": "colorado",
+          "lat": 39.7945,
+          "lng": -105.0953,
+          "clicks": 33,
+          "unique_clickers": 19
+        },
+        {
+          "city": "boydton",
+          "state": "virginia",
+          "lat": 36.6694,
+          "lng": -78.3877,
+          "clicks": 31,
+          "unique_clickers": 9
+        },
+        {
+          "city": "dallas",
+          "state": "texas",
+          "lat": 32.7797,
+          "lng": -96.8022,
+          "clicks": 27,
+          "unique_clickers": 17
+        },
+        {
+          "city": "thornton",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 27,
+          "unique_clickers": 15
+        },
+        {
+          "city": "mountain view",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 24,
+          "unique_clickers": 18
+        },
+        {
+          "city": "boulder",
+          "state": "colorado",
+          "lat": 40.0128,
+          "lng": -105.2759,
+          "clicks": 22,
+          "unique_clickers": 12
+        },
+        {
+          "city": "boston",
+          "state": "massachusetts",
+          "lat": 42.3611,
+          "lng": -71.0518,
+          "clicks": 22,
+          "unique_clickers": 9
+        },
+        {
+          "city": "dulles",
+          "state": "virginia",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 20,
+          "unique_clickers": 1
+        },
+        {
+          "city": "columbus",
+          "state": "ohio",
+          "lat": 39.9587,
+          "lng": -82.9987,
+          "clicks": 19,
+          "unique_clickers": 10
+        },
+        {
+          "city": "scottsdale",
+          "state": "arizona",
+          "lat": 33.4935,
+          "lng": -111.9211,
+          "clicks": 19,
+          "unique_clickers": 8
+        },
+        {
+          "city": "san francisco",
+          "state": "california",
+          "lat": 37.7794,
+          "lng": -122.4176,
+          "clicks": 18,
+          "unique_clickers": 13
+        },
+        {
+          "city": "glenwood springs",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 17,
+          "unique_clickers": 7
+        },
+        {
+          "city": "steamboat springs",
+          "state": "colorado",
+          "lat": 40.4814,
+          "lng": -106.8295,
+          "clicks": 15,
+          "unique_clickers": 7
+        },
+        {
+          "city": "chicago",
+          "state": "illinois",
+          "lat": 41.87577,
+          "lng": -87.620605,
+          "clicks": 14,
+          "unique_clickers": 8
+        },
+        {
+          "city": "houston",
+          "state": "texas",
+          "lat": 29.7646,
+          "lng": -95.3657,
+          "clicks": 14,
+          "unique_clickers": 8
+        },
+        {
+          "city": "lakewood",
+          "state": "colorado",
+          "lat": 39.7425,
+          "lng": -105.098,
+          "clicks": 13,
+          "unique_clickers": 9
+        },
+        {
+          "city": "broomfield",
+          "state": "colorado",
+          "lat": 39.8831,
+          "lng": -105.1122,
+          "clicks": 12,
+          "unique_clickers": 9
+        },
+        {
+          "city": "larkspur",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 12,
+          "unique_clickers": 3
+        },
+        {
+          "city": "wheat ridge",
+          "state": "colorado",
+          "lat": 39.7747,
+          "lng": -105.0968,
+          "clicks": 12,
+          "unique_clickers": 8
+        },
+        {
+          "city": "new york",
+          "state": "new york",
+          "lat": 40.7547,
+          "lng": -73.9614,
+          "clicks": 12,
+          "unique_clickers": 10
+        },
+        {
+          "city": "richmond",
+          "state": "virginia",
+          "lat": 37.5538,
+          "lng": -77.4603,
+          "clicks": 11,
+          "unique_clickers": 3
+        },
+        {
+          "city": "tampa",
+          "state": "florida",
+          "lat": 27.8773,
+          "lng": -82.5156,
+          "clicks": 10,
+          "unique_clickers": 2
+        },
+        {
+          "city": "miami",
+          "state": "florida",
+          "lat": 25.9585,
+          "lng": -80.1381,
+          "clicks": 10,
+          "unique_clickers": 7
+        },
+        {
+          "city": "colorado springs",
+          "state": "colorado",
+          "lat": 38.833916,
+          "lng": -104.82136,
+          "clicks": 9,
+          "unique_clickers": 6
+        },
+        {
+          "city": "kansas city",
+          "state": "missouri",
+          "lat": 38.9592,
+          "lng": -94.5961,
+          "clicks": 8,
+          "unique_clickers": 2
+        },
+        {
+          "city": "lone tree",
+          "state": "colorado",
+          "lat": 39.5523,
+          "lng": -104.8883,
+          "clicks": 7,
+          "unique_clickers": 3
+        },
+        {
+          "city": "estes park",
+          "state": "colorado",
+          "lat": 40.3658,
+          "lng": -105.5142,
+          "clicks": 7,
+          "unique_clickers": 2
+        },
+        {
+          "city": "sunnyvale",
+          "state": "california",
+          "lat": 37.36883,
+          "lng": -122.03615,
+          "clicks": 6,
+          "unique_clickers": 4
+        },
+        {
+          "city": "tel aviv",
+          "state": "tel aviv",
+          "lat": 32.0804,
+          "lng": 34.7807,
+          "clicks": 6,
+          "unique_clickers": 2
+        },
+        {
+          "city": "lafayette",
+          "state": "colorado",
+          "lat": 39.997,
+          "lng": -105.0974,
+          "clicks": 6,
+          "unique_clickers": 3
+        },
+        {
+          "city": "salt lake city",
+          "state": "utah",
+          "lat": 40.7592,
+          "lng": -111.8875,
+          "clicks": 6,
+          "unique_clickers": 3
+        },
+        {
+          "city": "westminster",
+          "state": "colorado",
+          "lat": 39.9073,
+          "lng": -105.0156,
+          "clicks": 6,
+          "unique_clickers": 3
+        },
+        {
+          "city": "spokane",
+          "state": "washington",
+          "lat": 47.7345,
+          "lng": -117.447,
+          "clicks": 6,
+          "unique_clickers": 2
+        },
+        {
+          "city": "billings",
+          "state": "montana",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 6,
+          "unique_clickers": 2
+        },
+        {
+          "city": "lake worth",
+          "state": "florida",
+          "lat": 26.6165,
+          "lng": -80.0444,
+          "clicks": 6,
+          "unique_clickers": 2
+        },
+        {
+          "city": "pueblo",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "commerce city",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "las vegas",
+          "state": "nevada",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 5,
+          "unique_clickers": 4
+        },
+        {
+          "city": "charleston",
+          "state": "south carolina",
+          "lat": 32.7771,
+          "lng": -79.9305,
+          "clicks": 5,
+          "unique_clickers": 4
+        },
+        {
+          "city": "albuquerque",
+          "state": "new mexico",
+          "lat": 35.141,
+          "lng": -106.711,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "gypsum",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 5,
+          "unique_clickers": 2
+        },
+        {
+          "city": "evergreen",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "nashville",
+          "state": "tennessee",
+          "lat": 36.1406,
+          "lng": -86.7508,
+          "clicks": 5,
+          "unique_clickers": 3
+        },
+        {
+          "city": "washington",
+          "state": "district of columbia",
+          "lat": 38.894,
+          "lng": -77.0365,
+          "clicks": 4,
+          "unique_clickers": 4
+        },
+        {
+          "city": "palm desert",
+          "state": "california",
+          "lat": 33.7237,
+          "lng": -116.3803,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "the valley",
+          "state": "anguilla",
+          "lat": 18.217,
+          "lng": -63.051,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "fort collins",
+          "state": "colorado",
+          "lat": 40.5447,
+          "lng": -105.1069,
+          "clicks": 4,
+          "unique_clickers": 3
+        },
+        {
+          "city": "morganton",
+          "state": "north carolina",
+          "lat": 35.7464,
+          "lng": -81.6774,
+          "clicks": 4,
+          "unique_clickers": 3
+        },
+        {
+          "city": "sugar land",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "des moines",
+          "state": "iowa",
+          "lat": 41.6015,
+          "lng": -93.6127,
+          "clicks": 4,
+          "unique_clickers": 4
+        },
+        {
+          "city": "louisville",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 3
+        },
+        {
+          "city": "abilene",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "milwaukee",
+          "state": "wisconsin",
+          "lat": 43.0475,
+          "lng": -87.8964,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "orlando",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 2
+        },
+        {
+          "city": "santa clarita",
+          "state": "california",
+          "lat": 34.3802,
+          "lng": -118.5219,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "coconut creek",
+          "state": "florida",
+          "lat": 26.2546,
+          "lng": -80.1762,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "tucson",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 4,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wilmington",
+          "state": "delaware",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "detroit",
+          "state": "michigan",
+          "lat": 42.3318,
+          "lng": -83.0465,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "euless",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cancun",
+          "state": "quintana roo",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "peoria",
+          "state": "arizona",
+          "lat": 33.5812,
+          "lng": -112.2384,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "windsor",
+          "state": "colorado",
+          "lat": 40.4837,
+          "lng": -104.8994,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "Unknown",
+          "state": "Unknown",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "edwards",
+          "state": "colorado",
+          "lat": 39.649,
+          "lng": -106.5966,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "greeley",
+          "state": "colorado",
+          "lat": 40.4102,
+          "lng": -104.7584,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "diamond bar",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "eatontown",
+          "state": "new jersey",
+          "lat": 40.3014,
+          "lng": -74.0705,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cheyenne",
+          "state": "wyoming",
+          "lat": 41.1437,
+          "lng": -104.8117,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "avon",
+          "state": "colorado",
+          "lat": 39.6308,
+          "lng": -106.52,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "erie",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 3,
+          "unique_clickers": 1
+        },
+        {
+          "city": "clermont",
+          "state": "georgia",
+          "lat": 34.4801,
+          "lng": -83.7856,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "boise",
+          "state": "idaho",
+          "lat": 43.6339,
+          "lng": -116.2942,
+          "clicks": 3,
+          "unique_clickers": 3
+        },
+        {
+          "city": "pleasanton",
+          "state": "california",
+          "lat": 37.6652,
+          "lng": -121.8734,
+          "clicks": 3,
+          "unique_clickers": 2
+        },
+        {
+          "city": "brisbane",
+          "state": "queensland",
+          "lat": -27.4683,
+          "lng": 153.0322,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kihei",
+          "state": "hawaii",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "naples",
+          "state": "florida",
+          "lat": 26.1883,
+          "lng": -81.7071,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sioux falls",
+          "state": "south dakota",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "rockwall",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "oklahoma city",
+          "state": "oklahoma",
+          "lat": 35.58,
+          "lng": -97.5642,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "granby",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "brighton",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "omaha",
+          "state": "nebraska",
+          "lat": 41.2612,
+          "lng": -95.9354,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "longmont",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "moncks corner",
+          "state": "south carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pittsburgh",
+          "state": "pennsylvania",
+          "lat": 40.4858,
+          "lng": -80.017,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "puerto vallarta",
+          "state": "jalisco",
+          "lat": 20.6176,
+          "lng": -105.2331,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "atlanta",
+          "state": "georgia",
+          "lat": 33.7485,
+          "lng": -84.3871,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "minot",
+          "state": "north dakota",
+          "lat": 48.23244,
+          "lng": -101.29625,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "guadalajara",
+          "state": "jalisco",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "highlands ranch",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kalispell",
+          "state": "montana",
+          "lat": 48.1999,
+          "lng": -114.3034,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "carbondale",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "gunnison",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "grand junction",
+          "state": "colorado",
+          "lat": 39.1101,
+          "lng": -108.5991,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "cambridge",
+          "state": "cambridgeshire",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "hopkinsville",
+          "state": "kentucky",
+          "lat": 36.8633,
+          "lng": -87.4848,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "mamaroneck",
+          "state": "new york",
+          "lat": 40.9484,
+          "lng": -73.7324,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "brooklyn",
+          "state": "new york",
+          "lat": 40.6469,
+          "lng": -73.9344,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bluffton",
+          "state": "south carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fond du lac",
+          "state": "wisconsin",
+          "lat": 43.7746,
+          "lng": -88.4376,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san diego",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "san clemente",
+          "state": "california",
+          "lat": 33.4601,
+          "lng": -117.6382,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fowler",
+          "state": "indiana",
+          "lat": 40.6146,
+          "lng": -87.3259,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "irvine",
+          "state": "california",
+          "lat": 33.6914,
+          "lng": -117.7913,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "peoria",
+          "state": "illinois",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 1
+        },
+        {
+          "city": "forest park",
+          "state": "illinois",
+          "lat": 41.8734,
+          "lng": -87.8107,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "mundelein",
+          "state": "illinois",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 2,
+          "unique_clickers": 2
+        },
+        {
+          "city": "mount laurel",
+          "state": "new jersey",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "newark",
+          "state": "new york",
+          "lat": 43.0475,
+          "lng": -77.094,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "redmond",
+          "state": "washington",
+          "lat": 47.68222,
+          "lng": -122.12301,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "manassas",
+          "state": "virginia",
+          "lat": 38.7493,
+          "lng": -77.4719,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "edison",
+          "state": "new jersey",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san jose",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "indian wells",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "shallotte",
+          "state": "north carolina",
+          "lat": 33.9626,
+          "lng": -78.4101,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "kapaa",
+          "state": "hawaii",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "holland",
+          "state": "michigan",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "council bluffs",
+          "state": "iowa",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "tempe",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san luis rio colorado",
+          "state": "sonora",
+          "lat": 32.46306,
+          "lng": -114.77667,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "monument",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "webster groves",
+          "state": "missouri",
+          "lat": 38.5904,
+          "lng": -90.3467,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "strasburg",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "madison",
+          "state": "wisconsin",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "silver city",
+          "state": "new mexico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wailuku",
+          "state": "hawaii",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "vancouver",
+          "state": "washington",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "delafield",
+          "state": "wisconsin",
+          "lat": 43.0538,
+          "lng": -88.3976,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "canoga park",
+          "state": "california",
+          "lat": 34.1994,
+          "lng": -118.5972,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "craig",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "santiago papasquiaro",
+          "state": "durango",
+          "lat": 25.0444,
+          "lng": -105.4154,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "breckenridge",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mesick",
+          "state": "michigan",
+          "lat": 44.4081,
+          "lng": -85.7073,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "irving",
+          "state": "texas",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bellevue",
+          "state": "washington",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sun prairie",
+          "state": "wisconsin",
+          "lat": 43.1899,
+          "lng": -89.2185,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "hicksville",
+          "state": "new york",
+          "lat": 40.763332,
+          "lng": -73.52333,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "st louis",
+          "state": "missouri",
+          "lat": 38.6285,
+          "lng": -90.3294,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bloomington",
+          "state": "illinois",
+          "lat": 40.4798,
+          "lng": -88.9922,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "leadville",
+          "state": "colorado",
+          "lat": 39.2458,
+          "lng": -106.3003,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "atwood",
+          "state": "kansas",
+          "lat": 39.816,
+          "lng": -101.0414,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "boca raton",
+          "state": "florida",
+          "lat": 26.3487,
+          "lng": -80.1501,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mayfield",
+          "state": "kentucky",
+          "lat": 36.74172,
+          "lng": -88.63672,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pembroke pines",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "haverhill",
+          "state": "massachusetts",
+          "lat": 42.7853,
+          "lng": -71.0714,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mead",
+          "state": "colorado",
+          "lat": 40.2353,
+          "lng": -104.9942,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "huntington beach",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "midvale",
+          "state": "utah",
+          "lat": 40.6118,
+          "lng": -111.9008,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "afton",
+          "state": "wyoming",
+          "lat": 42.7249,
+          "lng": -110.9319,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "glendale",
+          "state": "arizona",
+          "lat": 33.5364,
+          "lng": -112.1921,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mayer",
+          "state": "arizona",
+          "lat": 34.396,
+          "lng": -112.2407,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "escondido",
+          "state": "california",
+          "lat": 33.124,
+          "lng": -117.0835,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lebanon",
+          "state": "tennessee",
+          "lat": 36.211,
+          "lng": -86.2944,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "secaucus",
+          "state": "new jersey",
+          "lat": 40.7908,
+          "lng": -74.056,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "ponderosa park",
+          "state": "colorado",
+          "lat": 39.4083,
+          "lng": -104.6511,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "wichita",
+          "state": "kansas",
+          "lat": 37.6996,
+          "lng": -97.315,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "portland",
+          "state": "oregon",
+          "lat": 45.5248,
+          "lng": -122.6789,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "slidell",
+          "state": "louisiana",
+          "lat": 30.2944,
+          "lng": -89.815,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "ocala",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "lawrence",
+          "state": "kansas",
+          "lat": 38.977,
+          "lng": -95.2382,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "carlsbad",
+          "state": "california",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "loveland",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "edmond",
+          "state": "oklahoma",
+          "lat": 35.6211,
+          "lng": -97.4757,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "winnetka",
+          "state": "illinois",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "mexico city",
+          "state": "ciudad de mexico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "fort myers",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "frisco",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "jacksonville",
+          "state": "florida",
+          "lat": 30.3337,
+          "lng": -81.6542,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "conifer",
+          "state": "colorado",
+          "lat": 39.5224,
+          "lng": -105.3209,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "san juan",
+          "state": "puerto rico",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bethpage",
+          "state": "new york",
+          "lat": 40.744286,
+          "lng": -73.48193,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pine",
+          "state": "colorado",
+          "lat": 39.4665,
+          "lng": -105.3732,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "camp verde",
+          "state": "arizona",
+          "lat": 34.5724,
+          "lng": -111.8554,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bigfork",
+          "state": "montana",
+          "lat": 48.0619,
+          "lng": -114.0769,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "green river",
+          "state": "wyoming",
+          "lat": 41.522,
+          "lng": -109.4704,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "duchesne",
+          "state": "utah",
+          "lat": 40.1687,
+          "lng": -110.403,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "toronto",
+          "state": "ontario",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "evans",
+          "state": "colorado",
+          "lat": 40.3803,
+          "lng": -104.6953,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "vail",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "west jordan",
+          "state": "utah",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cabo san lucas",
+          "state": "baja california sur",
+          "lat": 22.8853,
+          "lng": -109.9101,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "eureka",
+          "state": "montana",
+          "lat": 48.8795,
+          "lng": -115.0579,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "cave creek",
+          "state": "arizona",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "johnstown",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "alamosa",
+          "state": "colorado",
+          "lat": 37.4725,
+          "lng": -105.8796,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "belle fourche",
+          "state": "south dakota",
+          "lat": 44.6739,
+          "lng": -103.8452,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "ponce",
+          "state": "puerto rico",
+          "lat": 18.0103,
+          "lng": -66.6067,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "chagrin falls",
+          "state": "ohio",
+          "lat": 41.4459,
+          "lng": -81.4212,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "moultonborough",
+          "state": "new hampshire",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "livingston",
+          "state": "montana",
+          "lat": 45.6542,
+          "lng": -110.5603,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "queens",
+          "state": "new york",
+          "lat": 40.7465,
+          "lng": -73.909,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "bemidji",
+          "state": "minnesota",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "silverthorne",
+          "state": "colorado",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "orem",
+          "state": "utah",
+          "lat": 40.2976,
+          "lng": -111.6903,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "warsaw",
+          "state": "indiana",
+          "lat": 41.2437,
+          "lng": -85.8528,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "raleigh",
+          "state": "north carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "belen",
+          "state": "new mexico",
+          "lat": 34.6628,
+          "lng": -106.7764,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "galloway",
+          "state": "ohio",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "seattle",
+          "state": "washington",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "durham",
+          "state": "north carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "minneapolis",
+          "state": "minnesota",
+          "lat": 44.9509,
+          "lng": -93.3366,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "danielson",
+          "state": "connecticut",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "pensacola",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "summerville",
+          "state": "south carolina",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "smithfield",
+          "state": "pennsylvania",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "hialeah",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "sandpoint",
+          "state": "idaho",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "navarre",
+          "state": "florida",
+          "lat": 0,
+          "lng": 0,
+          "clicks": 1,
+          "unique_clickers": 1
+        },
+        {
+          "city": "brook park",
+          "state": "ohio",
+          "lat": 41.3957,
+          "lng": -81.8157,
+          "clicks": 1,
+          "unique_clickers": 1
+        }
+      ],
+      "clicks_by_age": {
+        "0": 3483,
+        "1": 157,
+        "2": 45,
+        "3": 3
+      },
+      "clicks_by_hour": {
+        "0": 1186,
+        "1": 716,
+        "2": 579,
+        "3": 406,
+        "4": 191,
+        "5": 108,
+        "6": 75,
+        "7": 57,
+        "8": 64,
+        "9": 59,
+        "10": 52,
+        "11": 21,
+        "12": 16,
+        "13": 15,
+        "14": 11,
+        "15": 2,
+        "16": 8,
+        "22": 1,
+        "23": 5
+      },
+      "_v": 6
+    },
     {
       "date": "2026-08-25",
       "email_id": "220206382724",
@@ -1722573,6 +1727838,186 @@
       "nl_dates": [
         "2026-05-07"
       ]
+    },
+    {
+      "path": "/first-interstate-bank-arrives-in-colorado-after-successful-merger-with-great-western-bank",
+      "url": "https://businessden.com/first-interstate-bank-arrives-in-colorado-after-successful-merger-with-great-western-bank/",
+      "title": "First Interstate Bank Arrives in Colorado After Successful Merger with Great Western Bank",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/first-western-trust-rings-the-nasdaq-closing-bell-ahead-of-25-years-of-serving-wealth-creators",
+      "url": "https://businessden.com/first-western-trust-rings-the-nasdaq-closing-bell-ahead-of-25-years-of-serving-wealth-creators/",
+      "title": "First Western Trust Rings the Nasdaq\u00a0Closing Bell Ahead of 25 Years of Serving\u00a0Wealth Creators",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/inside-31-albion-place-a-castle-pines-estate-where-architecture-meets-zen-garden-design",
+      "url": "https://businessden.com/inside-31-albion-place-a-castle-pines-estate-where-architecture-meets-zen-garden-design/",
+      "title": "Inside 31 Albion Place: A Castle Pines Estate Where Architecture Meets Zen Garden Design",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/solving-5-equipment-maintenance-challenges-with-technology",
+      "url": "https://businessden.com/solving-5-equipment-maintenance-challenges-with-technology/",
+      "title": "Solving 5 Equipment Maintenance Challenges with Technology",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-4-ways-equipment-management-can-lower-insurance-premiums",
+      "url": "https://businessden.com/sponsored-content-4-ways-equipment-management-can-lower-insurance-premiums/",
+      "title": "4 Ways Equipment Management Can Lower Insurance Premiums",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-6-ways-construction-fleet-management-software-solves-problems",
+      "url": "https://businessden.com/sponsored-content-6-ways-construction-fleet-management-software-solves-problems/",
+      "title": "6 Ways Construction Fleet Management Software Solves Problems",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-amendment-87-would-raise-the-cost-of-doing-business-in-colorado",
+      "url": "https://businessden.com/sponsored-content-amendment-87-would-raise-the-cost-of-doing-business-in-colorado/",
+      "title": "Sponsored Content: Amendment 87 would raise the cost of doing business in Colorado\u00a0",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-building-smart-hospitality-construction-mythbusters",
+      "url": "https://businessden.com/sponsored-content-building-smart-hospitality-construction-mythbusters/",
+      "title": "MythBusters | Hospitality Construction",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-business-relocation-why-denver-is-a-great-place-to-move-your-business",
+      "url": "https://businessden.com/sponsored-content-business-relocation-why-denver-is-a-great-place-to-move-your-business/",
+      "title": "Business relocation; Why Denver is a great place to move your business",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-during-cybersecurity-awareness-month-use-these-tips-to-protect-your-business-from-attacks",
+      "url": "https://businessden.com/sponsored-content-during-cybersecurity-awareness-month-use-these-tips-to-protect-your-business-from-attacks/",
+      "title": "During Cybersecurity Awareness Month, Use These Tips to Protect Your Business from Attacks\u00a0",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-energize-denver-new-energy-performance-regulations-for-building-owners-take-effect",
+      "url": "https://businessden.com/sponsored-content-energize-denver-new-energy-performance-regulations-for-building-owners-take-effect/",
+      "title": "Energize Denver \u2013 New Energy Performance Regulations for Building Owners Take Effect",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-financial-feed",
+      "url": "https://businessden.com/sponsored-content-financial-feed/",
+      "title": "Sponsored Content: Financial Feed",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-fraud-isnt-slowing-down-heres-how-colorado-businesses-can-protect-themselves",
+      "url": "https://businessden.com/sponsored-content-fraud-isnt-slowing-down-heres-how-colorado-businesses-can-protect-themselves/",
+      "title": "Sponsored Content: Fraud isn&#8217;t slowing down. Here&#8217;s how Colorado businesses can protect themselves",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-gator-home-remodel-is-elevating-homes",
+      "url": "https://businessden.com/sponsored-content-gator-home-remodel-is-elevating-homes/",
+      "title": "Gator Home Remodel is Elevating Homes",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-healthcare-insights-bending-the-healthcare-cost-curve",
+      "url": "https://businessden.com/sponsored-content-healthcare-insights-bending-the-healthcare-cost-curve/",
+      "title": "Healthcare Insights: Bending the Healthcare Cost Curve",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-how-business-leaders-can-keep-the-staffing-balance-on-the-pandemic-roller-coaster",
+      "url": "https://businessden.com/sponsored-content-how-business-leaders-can-keep-the-staffing-balance-on-the-pandemic-roller-coaster/",
+      "title": "How business leaders can keep the staffing balance on the pandemic roller coaster",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-how-to-select-the-right-garage-door-for-your-home",
+      "url": "https://businessden.com/sponsored-content-how-to-select-the-right-garage-door-for-your-home/",
+      "title": "How to Select the Right Garage Door for Your Home",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-meet-a-trusted-local-partner-for-plumbing-solutions-midwest-plumbing-co",
+      "url": "https://businessden.com/sponsored-content-meet-a-trusted-local-partner-for-plumbing-solutions-midwest-plumbing-co/",
+      "title": "Meet a Trusted Local Partner for Plumbing Solutions: Midwest Plumbing Co.",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-what-pncs-merger-with-firstbank-could-mean-for-coloradans",
+      "url": "https://businessden.com/sponsored-content-what-pncs-merger-with-firstbank-could-mean-for-coloradans/",
+      "title": "What PNC\u2019s merger with FirstBank could mean for Coloradans",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
+    },
+    {
+      "path": "/sponsored-content-why-colorado-business-owners-trust-southstate",
+      "url": "https://businessden.com/sponsored-content-why-colorado-business-owners-trust-southstate/",
+      "title": "Why Colorado Business Owners Trust SouthState",
+      "nl_clicks": 0,
+      "nl_unique": 0,
+      "nl_sends": 0,
+      "nl_dates": []
     }
   ]
 }
